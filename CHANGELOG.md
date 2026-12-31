@@ -2,6 +2,23 @@
 
 All notable changes to TPK AI Coding Policies will be documented in this file.
 
+## [1.0.1] - Unreleased (Compatibility and documentation update)
+
+### Added
+
+- [`bootstrap/gemini/GEMINI.md`](bootstrap/gemini/GEMINI.md): lightweight Gemini bootstrap instructing agents to read the complete authoritative Gemini policy (`policies/TPK-AI-Coding-Policy-Gemini-v1.0.md`) across bounded ranges when direct injection is truncated.
+- [`compatibility/Gemini-Antigravity.md`](compatibility/Gemini-Antigravity.md): observed compatibility report covering Antigravity desktop on Linux Mint 27 (testing date 2026-12-30), policy truncation findings, user-level SwarmPup v1.0.0 discovery, scenarios G00–G08, and limitations.
+
+### Changed
+
+- Updated `README.md` with a concise compatibility matrix, a link to the Gemini / Antigravity compatibility report, and Gemini bootstrap installation guidance while preserving existing guidance for other harnesses.
+
+### Notes
+
+- No engineering policy or SwarmPup behavioral revisions are included in this update.
+- Real multi-agent execution, Codex compatibility, and local LLM compatibility remain untested.
+- Version 1.0.1 is unreleased; no release archive or tag has been published.
+
 ## [1.0.0] - 2026-12-30 (Experimental public pre-release)
 
 ### Added
