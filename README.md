@@ -43,14 +43,14 @@ By design, the Codex and Gemini policies permit explicitly authorized alternate 
 
 ## SwarmPup
 
-SwarmPup is an optional, explicitly activated agent orchestration skill designed for complex engineering tasks that benefit from multiple independent workstreams. Its public definition at [`skills/swarmpup/SKILL.md`](skills/swarmpup/SKILL.md) is currently a pre-release review draft pending reconciliation and live runtime verification.
+SwarmPup is an optional, explicitly activated agent orchestration skill designed for complex engineering tasks that benefit from multiple independent workstreams. Its public edition is documented in [`skills/swarmpup/README.md`](skills/swarmpup/README.md) and [`skills/swarmpup/SKILL.md`](skills/swarmpup/SKILL.md) (with optional OpenAI metadata at [`skills/swarmpup/agents/openai.yaml`](skills/swarmpup/agents/openai.yaml)). It is experimental: live runtime compatibility and policy compliance remain untested.
 
 | Mode | Maximum cumulative subagents per task |
 |---|---:|
 | Standard operation | 4 |
 | SwarmPup explicitly activated | 8 |
 
-These limits are ceilings, not targets.
+These limits are ceilings, not targets. Under SwarmPup, simultaneous active workers are capped at four across hosts; compatible local LLM harnesses start with at most two concurrent workers and scale only after measuring adequate capacity and benefit.
 
 SwarmPup emphasizes:
 
@@ -97,11 +97,11 @@ Do not assume that an agent harness supports verified model selection or native 
 
 If the required route cannot be verified, continue without subagents.
 
-### 4. Optionally install SwarmPup (pre-release draft)
+### 4. Optionally install SwarmPup
 
-A pre-release review draft of the SwarmPup skill is included at [`skills/swarmpup/SKILL.md`](skills/swarmpup/SKILL.md). It is **not yet finalized or reconciled** with the latest installed skill source and its companion files, and live runtime execution has not been independently verified.
+The public SwarmPup skill (v1.0, experimental) is included in [`skills/swarmpup/`](skills/swarmpup/README.md). Review [`skills/swarmpup/README.md`](skills/swarmpup/README.md) for installation, bounded first-trial guidance, and limitations, and [`skills/swarmpup/SKILL.md`](skills/swarmpup/SKILL.md) for the complete workflow and route-verification rules.
 
-Once finalized for release, install the SwarmPup skill using your agent harness's supported skill installation mechanism.
+Live runtime compatibility, skill discovery, routing, concurrency, and policy compliance have not yet been verified on specific hosts. Test in a bounded, read-only trial before broader use.
 
 Explicitly invoke SwarmPup when a sufficiently complex task warrants additional delegation.
 

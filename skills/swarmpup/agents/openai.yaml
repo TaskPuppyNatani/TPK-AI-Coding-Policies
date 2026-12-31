@@ -1,0 +1,6 @@
+interface:
+  display_name: "SwarmPup"
+  short_description: "Opt-in native coding agent orchestration"
+  default_prompt: "Use $swarmpup for a bounded read-only audit of this repository; verify the effective policy, worker routes and limits before delegating."
+policy:
+  allow_implicit_invocation: false
