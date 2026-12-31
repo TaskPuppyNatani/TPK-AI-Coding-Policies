@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="assets/tpk-logo.png" alt="TPK AI Coding Policies logo" width="160">
+
 # TPK AI Coding Policies
 
 **Less unnecessary work. More reliable code.**
@@ -5,6 +9,21 @@
 A collection of structured engineering policies and agent orchestration instructions for AI-assisted software development.
 
 Created by **TaskPuppyNatani**.
+
+<p>
+  <a href="https://github.com/TaskPuppyNatani/TPK-AI-Coding-Policies/releases"><img src="https://img.shields.io/github/v/release/TaskPuppyNatani/TPK-AI-Coding-Policies?include_prereleases&amp;style=flat-square&amp;label=release&amp;color=7B3FE4" alt="GitHub release version (including pre-releases)"></a>
+  <a href="https://github.com/TaskPuppyNatani/TPK-AI-Coding-Policies/releases"><img src="https://img.shields.io/github/downloads/TaskPuppyNatani/TPK-AI-Coding-Policies/total?style=flat-square&amp;label=asset%20downloads&amp;color=00B8D9" alt="Total GitHub release asset downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/TaskPuppyNatani/TPK-AI-Coding-Policies?style=flat-square&amp;label=license&amp;color=39D353" alt="MIT License"></a>
+  <a href="https://github.com/TaskPuppyNatani/TPK-AI-Coding-Policies/stargazers"><img src="https://img.shields.io/github/stars/TaskPuppyNatani/TPK-AI-Coding-Policies?style=flat-square&amp;label=stars&amp;color=7B3FE4" alt="GitHub stars"></a>
+  <a href="https://github.com/TaskPuppyNatani/TPK-AI-Coding-Policies/forks"><img src="https://img.shields.io/github/forks/TaskPuppyNatani/TPK-AI-Coding-Policies?style=flat-square&amp;label=forks&amp;color=00B8D9" alt="GitHub forks"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-experimental%20pre--release-39D353?style=flat-square" alt="Experimental release status"></a>
+</p>
+
+<sub>Asset downloads counts GitHub release assets only (not source archive downloads).</sub>
+
+</div>
+
+---
 
 ## Overview
 
@@ -18,11 +37,11 @@ The goal is not to make AI coding agents do less work.
 
 ## Available Policies
 
-| Policy | Intended environment |
-|---|---|
-| [Codex](policies/TPK-AI-Coding-Policy-Codex-v1.0.md) | OpenAI Codex and compatible workflows |
-| [Gemini](policies/TPK-AI-Coding-Policy-Gemini-v1.0.md) | Gemini-based coding agents |
-| [Local LLM](policies/TPK-AI-Coding-Policy-Local-LLM-v1.0.md) | Locally hosted language models and compatible agent harnesses |
+| Codex | Gemini | Local LLM |
+| :---: | :---: | :---: |
+| OpenAI Codex and compatible workflows | Gemini-based coding agents | Locally hosted language models and compatible agent harnesses |
+| Explicitly authorized alternate worker models or allowlists permitted | Explicitly authorized alternate Gemini routes or allowlists permitted | Same verified local checkpoint and variant (including quantization when applicable) |
+| [Open Codex policy →](policies/TPK-AI-Coding-Policy-Codex-v1.0.md) | [Open Gemini policy →](policies/TPK-AI-Coding-Policy-Gemini-v1.0.md) | [Open Local LLM policy →](policies/TPK-AI-Coding-Policy-Local-LLM-v1.0.md) |
 
 Each policy shares a common engineering philosophy while accounting for the capabilities and limitations of its intended environment.
 
@@ -185,6 +204,10 @@ This repository is licensed under the MIT License. See [LICENSE](LICENSE) for de
 
 ---
 
+<div align="center">
+
 **TPK AI Coding Policies**
 
 *Efficient by design. Accountable by principle.*
+
+</div>
