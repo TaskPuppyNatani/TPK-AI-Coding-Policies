@@ -2,7 +2,7 @@
 
 All notable changes to TPK AI Coding Policies will be documented in this file.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-30 (Experimental public pre-release)
 
 ### Added
 
@@ -20,9 +20,8 @@ All notable changes to TPK AI Coding Policies will be documented in this file.
 - Reconciled the public SwarmPup skill package against the latest private source archive (reported completed prior to final documentation verification).
 - Completed policy, documentation, formatting, and privacy remediations across the root README, changelog, and three policy editions, including removing internal provenance notes and personal model-profile references from the public SwarmPup skill.
 
-### Pending before release
+### Pending validation
 
-- Live runtime compatibility, skill discovery, routing, concurrency, shutdown, telemetry, and policy-compliance checks remain untested across target hosts; document any checks actually performed and remaining limitations.
-- Final owner authorization for v1.0.0 publication.
+- Live runtime compatibility, skill discovery, routing, concurrency, shutdown, telemetry, and policy-compliance checks remain untested across target hosts and are pending validation (not waived or completed); document any checks actually performed and remaining limitations.
 
-The release date will be recorded when version 1.0.0 is published. No measured performance or token-saving claims are made by this changelog.
+Version 1.0.0 is released as an experimental public pre-release by owner authorization on 2026-12-30. No measured performance or token-saving claims are made by this changelog.
