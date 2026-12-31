@@ -108,6 +108,12 @@ TPK-AI-Coding-Policy-Codex-v1.0.md
 
 Ensure the agent can actually access and read the referenced file.
 
+#### Gemini / Antigravity bootstrap option
+
+In testing on Linux Mint 27 with Antigravity desktop, direct automatic injection of the full Gemini policy (50,771 bytes on disk) was truncated. To instruct Gemini to retrieve all 19 sections in bounded reads, copy [`bootstrap/gemini/GEMINI.md`](bootstrap/gemini/GEMINI.md) to your target workspace root as `GEMINI.md` and place the authoritative Gemini policy at the relative path specified inside it (`policies/TPK-AI-Coding-Policy-Gemini-v1.0.md`).
+
+Preserve any existing user instruction files—do not silently overwrite an existing `GEMINI.md`. See the [Gemini / Antigravity compatibility report](compatibility/Gemini-Antigravity.md) for the observed truncation behavior, installation details, and limitations.
+
 ### 3. Configure model restrictions
 
 Review the selected policy's model-routing requirements and configure any approved models or reasoning settings supported by your environment.
@@ -137,6 +143,16 @@ They are intended for use on:
 Actual tool availability, skill loading, model routing, telemetry, and delegation capabilities depend on the selected agent harness.
 
 A policy cannot grant capabilities that the underlying environment does not provide.
+
+### Observed compatibility matrix
+
+| Policy / Harness | Status | Details |
+| --- | --- | --- |
+| Gemini / Antigravity desktop (Linux Mint 27, Gemini Helium (Medium) configured selection) | 9/9 behavioral scenarios satisfied with bootstrap (see evidence limitations; real delegation untested) | [Gemini / Antigravity report](compatibility/Gemini-Antigravity.md) |
+| Codex | Untested | Pending live compatibility validation |
+| Local LLM | Untested | Pending live compatibility validation |
+
+These entries record observed behavioral compatibility rather than platform guarantees, universal model compatibility, or real multi-agent execution.
 
 ## Task Reporting
 
